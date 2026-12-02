@@ -223,13 +223,15 @@ experiment(n=20,mh=67,sdh=5,reps=1000)
 
 
 
+?glm
 
 
+##########
 
+glmSmoke<-glm(currentSmoker~age,data=children, family='binomial')
+plot(glmSmoke)
 
-
-
-
-
+quartz()
+check_model(glmSmoke)
 
 
